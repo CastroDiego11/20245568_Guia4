@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Didact Gothic', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e5e5e5;
+  color: #333;
+  line-height: 1.5;
+}
+
+.top {
+  background: #464d52;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem 1rem;
+}
+
+.top h1 {
+  font-size: 1.7rem;
+}
+
+.top .sub {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.bloque {
+  background: white;
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1.2rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+
+.bloque h2 {
+  margin-bottom: .8rem;
+  color: #464d52;
+}
+
+.datos-flex {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.datos-flex .bio {
+  flex: 1;
+}
+
+.lista-guias {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.guia {
+  background: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  flex: 1 1 300px;
+}
+
+.guia h3 {
+  margin-bottom: .5rem;
+}
+
+.guia a {
+  color: #2467ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.guia a:hover {
+  text-decoration: underline;
+}
+
+.foda-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.foda-item {
+  flex: 1 1 230px;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #fff;
+}
+
+.fortaleza { background: #2e7d32; }
+.oportunidad { background: #0277bd; }
+.debilidad { background: #c62828; }
+.amenaza { background: #6d4c41; }
+
+.foda-item h3 {
+  margin-bottom: .5rem;
+}
+
+.foda-item ul {
+  margin-left: 1rem;
+}
+
+.pie {
+  text-align: center;
+  padding: 1rem;
+  color: #666;
+  font-size: .9rem;
+}
+
+@media screen and (max-width: 768px) {
+  .datos-flex {
+    flex-direction: column;
+  }
+
+  .lista-guias {
+    flex-direction: column;
+  }
+
+  .foda-grid {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .top h1 {
+    font-size: 1.4rem;
+  }
+
+  .bloque {
+    margin: 1rem .5rem;
+    padding: 1rem;
+  }
+
+  .guia {
+    flex: 1 1 100%;
+  }
+}

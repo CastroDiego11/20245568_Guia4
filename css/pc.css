@@ -1,0 +1,200 @@
+nav {
+    width: 100%;
+    font-size: 1.4em;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0px 0px 65px 0px;
+}
+
+nav ul li {
+    float: left;
+    margin: 0px;
+    padding: 10px 0px 0px 0px;
+    border-top: solid 2px white;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: .3em .5em;
+    margin: 0em .5em;
+    display: block;
+    color: white;
+    transition: color 1s, transform 3s;
+}
+
+nav ul li a:hover {
+    color: #AAA;
+    transform: scale(1.5);
+}
+
+nav ul li #inicio {
+    background: url(../img/turismo/home.png) no-repeat 0px 3px;
+    padding-left: 40px;
+}
+nav ul li #planes {
+    background: url(../img/turismo/planes.png) no-repeat 0px 3px;
+    padding-left: 40px;
+}
+nav ul li #galeria {
+    background: url(../img/turismo/galeria.png) no-repeat 0px 3px;
+    padding-left: 40px;
+}
+
+#encabezado {
+    margin: 0px auto;
+    width: 80%;
+    min-width: 650px;
+    max-width: 960px;
+}
+
+#superior #encabezado #logo {
+    margin: 0 auto;
+    width: 25%;
+    text-align: center;
+   float: none;
+}
+
+#encabezado nav {
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+    float: none;
+    border-top: 2px solid white;
+    padding-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.3em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1;
+    vertical-align: middle;
+    transition: color 0.3s ease;
+}
+
+nav ul li a img {
+    width: 26px;       
+    height: 26px;
+    vertical-align: middle; 
+}
+
+nav ul li a:hover {
+    color: #AAA;
+}
+
+#imgDesc {
+    width: 70%;              
+    margin: 30px auto 0;
+    display: flex;           
+    align-items: stretch;    
+    gap: 0;
+}
+
+#imgDesc img {
+    width: 65%;             
+    height: auto;
+    object-fit: cover;
+}
+
+#description {
+    width: 35%;
+    background-color: #b5b5b5;   
+    display: flex;
+    align-items: center;         
+}
+
+#description p {
+    margin: 5%;
+    color: #fff;
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 0.95em;
+}
+
+#contenido {
+    width: 80%;
+    margin: 0px auto;
+    clear: left;
+    overflow: auto;
+    min-width: 650px;
+    max-width: 960px;
+}
+
+.plan {
+    width: 26.7%;
+    padding: 2%;
+    margin: 30px 1.5%;
+    background-color: white;
+    border: solid 1px black;
+    border-radius: 10px;
+    float: left;
+    text-align: justify;
+}
+
+.plan img {
+    width: 100%;
+}
+
+#contenido div:nth-child(3n+1) {
+    margin-left: 0px;
+}
+
+#contenido div:nth-child(3n) {
+    margin-right: 0px;
+}
+
+.planes {
+    width: 94%;
+    background: white;
+    padding: 1% 3%;
+}
+
+.planes img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.planes h1 {
+    text-align: left;
+    font-size: 1.5em;
+}
+
+.planes .precio {
+    font-size: 1.1em;
+    margin: 20px 0px 5px;
+    padding-bottom: 15px;
+    border-bottom: solid 2px grey;
+    font-weight: bold;
+}
+
+#galeria .plan {
+    font-size: 1em;
+    padding-bottom: 10px;
+    margin: 30px 1.4% 10px;
+    display: inline-block;
+    float: none;
+    vertical-align: top;
+    text-align: center;
+    font-style: italic;
+}
